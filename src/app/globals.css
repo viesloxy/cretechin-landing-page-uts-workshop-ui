@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* CreTechin Custom Styles */
+:root {
+  --cretechin-primary: #FF6B00;
+  --cretechin-secondary: #FFB800;
+  --cretechin-gradient: linear-gradient(135deg, #FF6B00, #FFB800);
+}
+
+body {
+  background-color: #000000;
+  color: #ffffff;
+}
+
+/* CreTechin gradient text */
+.cretechin-gradient-text {
+  background: linear-gradient(135deg, #FF6B00, #FFB800);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* CreTechin gradient button */
+.cretechin-gradient-bg {
+  background: linear-gradient(135deg, #FF6B00, #FFB800);
+}
+
+/* Section backgrounds */
+.section-dark {
+  background-color: #000000;
+}
+
+.section-light {
+  background-color: #f2f2f2;
+}
+
+.section-white {
+  background-color: #ffffff;
+}
