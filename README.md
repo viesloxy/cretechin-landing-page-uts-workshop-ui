@@ -1,10 +1,16 @@
 # CreTechin — Landing Page
 
-![CreTechin Logo](./src/assets/images/Logo%20CreTechin%20With%20Teks.png)
-
-![Web Preview](./web-preview.jpeg)
+<p align="left">
+  <img src="./src/assets/images/Logo%20CreTechin%20With%20Teks.png" alt="CreTechin Logo" width="180">
+</p>
 
 Landing page untuk **CreTechin**, platform EdTech yang menjembatani teori akademik dengan kebutuhan industri lewat tiga pilar: **Creative**, **Technology**, dan **Business**. Dibangun dengan Next.js 14, TypeScript, dan Tailwind CSS, dengan fokus pada performa, responsivitas, dan micro-interactions yang halus.
+
+### Preview
+
+<p align="left">
+  <img src="./web-preview.jpeg" alt="Web Preview" width="900">
+</p>
 
 ---
 
@@ -112,4 +118,4 @@ Buka <http://localhost:3000> di browser.
 
 ---
 
-© CreTechin. Front-end landing page — Next.js · TypeScript · Tailwind CSS · Framer Motion.
+© CreTechin. Front-end landing page, Next.js, TypeScript, Tailwind CSS, Framer Motion.
