@@ -1,43 +1,58 @@
-# CreTechin Landing Page
+# CreTechin — Landing Page
 
 ![CreTechin Logo](./src/assets/images/Logo%20CreTechin%20With%20Teks.png)
 
-CreTechin adalah platform EdTech terintegrasi yang menjembatani kesenjangan antara teori akademik dan kebutuhan industri. Landing page responsif untuk platform pembelajaran digital yang fokus pada 3 pilar: Creative, Technology, dan Business.
+![Web Preview](./web-preview.jpeg)
 
-## Fitur
+Landing page untuk **CreTechin**, platform EdTech yang menjembatani teori akademik dengan kebutuhan industri lewat tiga pilar: **Creative**, **Technology**, dan **Business**. Dibangun dengan Next.js 14, TypeScript, dan Tailwind CSS, dengan fokus pada performa, responsivitas, dan micro-interactions yang halus.
 
-- **Desain Modern**: Tema gelap profesional dengan aksen kuning
-- **Responsif**: Desain yang sepenuhnya responsif untuk semua perangkat
-- **Animasi Smooth**: Animasi interaktif menggunakan Framer Motion
-- **Komponen Modular**: Arsitektur komponen yang mudah dipelihara
-- **TypeScript**: Dukungan TypeScript penuh
-- **Tailwind CSS**: Framework CSS untuk styling cepat
+---
+
+## Daftar Isi
+
+- [Tumpukan Teknologi](#tumpukan-teknologi)
+- [Sistem Desain](#sistem-desain)
+- [Struktur Proyek](#struktur-proyek)
+- [Section Halaman](#section-halaman)
+- [Memulai](#memulai)
+- [Script](#script)
+
+---
+
+## Tumpukan Teknologi
+
+| Layer        | Tools                          |
+| ------------ | ------------------------------ |
+| Framework    | Next.js 14 (App Router)        |
+| Bahasa       | TypeScript                     |
+| Styling      | Tailwind CSS + PostCSS         |
+| Animasi      | Framer Motion                  |
+| Font         | Inter (Google Fonts)           |
+| Utilitas     | `clsx`, `tailwind-merge`, CVA  |
 
 ## Sistem Desain
 
-- **Palet Warna**:
-  - Background: Hitam (`#000`)
-  - Teks: Putih
-  - Aksen: Kuning (`#FFFF00`)
-- **Tipografi**: Font keluarga Inter
-- **Komponen**: Komponen UI yang dapat digunakan ulang dengan styling konsisten
+- **Palet warna**: latar `#000`, teks putih, aksen kuning `#FFFF00`
+- **Tipografi**: keluarga font Inter (400 / 500 / 600 / 700)
+- **Komponen**: primitif UI reusable (`Button`, `Avatar`, `Tag`, `FeatureCard`) dengan variant pattern lewat `class-variance-authority`
+- **Animasi**: transisi masuk/keluar section via Framer Motion dengan `viewport` triggers
 
 ## Struktur Proyek
 
 ```
 src/
-├── app/                    # Direktori app Next.js
-│   ├── globals.css        # Styles global
-│   ├── layout.tsx         # Komponen layout utama
-│   └── page.tsx           # Halaman utama
+├── app/
+│   ├── globals.css
+│   ├── layout.tsx
+│   └── page.tsx
 ├── assets/
-│   └── images/            # Gambar dan SVG statis
-├── components/            # Komponen UI yang dapat digunakan ulang
+│   └── images/
+├── components/
 │   ├── Avatar.tsx
 │   ├── Button.tsx
 │   ├── FeatureCard.tsx
 │   └── Tag.tsx
-└── sections/              # Section halaman
+└── sections/
     ├── Beranda.tsx
     ├── CallToAction.tsx
     ├── Fitur.tsx
@@ -49,100 +64,52 @@ src/
     └── TentangMarketplace.tsx
 ```
 
-## Teknologi
+## Section Halaman
 
-- **Framework**: Next.js 14 (App Router)
-- **Bahasa**: TypeScript
-- **Styling**: Tailwind CSS
-- **Animasi**: Framer Motion
-- **Icons**: Custom SVG icons
-- **Font**: Inter (Google Fonts)
+| Section                    | Highlight                                                                  |
+| -------------------------- | -------------------------------------------------------------------------- |
+| `Navbar`                   | Navigasi responsif dengan logo CreTechin                                   |
+| `Beranda`                  | Hero, value proposition, browser mockup, logo draggable                    |
+| `LogoTicker`               | Marquee logo platform sosial (FB, X, IG, TikTok, Threads, YouTube)         |
+| `TentangLearningCenter`    | Kursus video on-demand & bootcamp dengan mockup browser                    |
+| `TentangMarketplace`       | Marketplace aset digital + checklist benefits                              |
+| `Fitur`                    | 3 feature cards (Program Belajar, Marketplace, Manajemen Acara)            |
+| `Testimoni`                | Kutipan pengguna dengan avatar                                             |
+| `CallToAction`             | Teks berjalan horizontal dengan tagline "Mulai Sekarang"                   |
+| `Footer`                   | Tautan dan informasi kontributor                                           |
 
 ## Memulai
 
 ### Prasyarat
 
-- Node.js 18+
-- npm, yarn, pnpm, atau bun
+- Node.js ≥ 18
+- npm / yarn / pnpm / bun
 
 ### Instalasi
 
-1. **Clone repository**
+```bash
+# 1. Clone
+git clone <repository-url>
+cd cretechin-landing-page
 
-   ```bash
-   git clone <repository-url>
-   cd cretechin-landing-page
-   ```
+# 2. Install dependencies
+npm install
 
-2. **Install dependencies**
+# 3. Jalankan dev server
+npm run dev
+```
 
-   ```bash
-   npm install
-   # atau
-   yarn install
-   # atau
-   pnpm install
-   ```
+Buka <http://localhost:3000> di browser.
 
-3. **Jalankan development server**
+## Script
 
-   ```bash
-   npm run dev
-   # atau
-   yarn dev
-   # atau
-   pnpm dev
-   ```
-
-4. **Buka browser**
-   Kunjungi [http://localhost:3000](http://localhost:3000) untuk melihat aplikasi.
-
-## Script yang Tersedia
-
-- `npm run dev` - Start development server
-- `npm run build` - Build untuk production
-- `npm run start` - Start production server
-- `npm run lint` - Run ESLint
-
-## Section Utama
-
-### Beranda
-
-- Headline dan value proposition
-- Tombol call-to-action
-- Elemen browser mockup dengan screenshot aplikasi
-- Logo draggable interaktif
-
-### CallToAction
-
-- Teks berjalan dengan animasi scroll
-- Tagline "Mulai Sekarang"
-
-### LogoTicker
-
-- Logo platform sosial media berjalan
-- Integrasi dengan Facebook, X, Instagram, TikTok, Threads, YouTube
-
-### Tentang Learning Center
-
-- Fitur learning center dengan browser mockup
-- Deskripsi kursus video on-demand dan bootcamp
-
-### Tentang Marketplace
-
-- Fitur marketplace aset digital
-- Benefits list dengan checklist
-
-### Testimoni
-
-- Testimonial pengguna dengan avatar
-- Quote dari pengguna
-
-### Fitur
-
-- 3 feature cards: Program Belajar, Marketplace, Manajemen Acara
-- Grid responsif dengan animasi
+| Perintah         | Fungsi                          |
+| ---------------- | ------------------------------- |
+| `npm run dev`    | Menjalankan development server  |
+| `npm run build`  | Build production                |
+| `npm run start`  | Menjalankan production server   |
+| `npm run lint`   | Menjalankan ESLint              |
 
 ---
 
-Dibuat dengan ❤️ menggunakan Next.js, TypeScript, Tailwind CSS, dan Framer Motion.
+© CreTechin. Front-end landing page — Next.js · TypeScript · Tailwind CSS · Framer Motion.
