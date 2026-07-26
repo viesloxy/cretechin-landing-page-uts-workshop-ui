@@ -1,10 +1,10 @@
-# CreTechin — Landing Page
+# CreTechin Landing Page
 
 <p align="left">
   <img src="./src/assets/images/Logo%20CreTechin%20With%20Teks.png" alt="CreTechin Logo" width="180">
 </p>
 
-Landing page untuk **CreTechin**, platform EdTech yang menjembatani teori akademik dengan kebutuhan industri lewat tiga pilar: **Creative**, **Technology**, dan **Business**. Dibangun dengan Next.js 14, TypeScript, dan Tailwind CSS, dengan fokus pada performa, responsivitas, dan micro-interactions yang halus.
+Landing page for **CreTechin**, an EdTech platform bridging academic theory and industry needs through three pillars: **Creative**, **Technology**, and **Business**. Built with Next.js 14, TypeScript, and Tailwind CSS, with a focus on performance, responsiveness, and smooth micro-interactions.
 
 ### Preview
 
@@ -14,36 +14,36 @@ Landing page untuk **CreTechin**, platform EdTech yang menjembatani teori akadem
 
 ---
 
-## Daftar Isi
+## Table of Contents
 
-- [Tumpukan Teknologi](#tumpukan-teknologi)
-- [Sistem Desain](#sistem-desain)
-- [Struktur Proyek](#struktur-proyek)
-- [Section Halaman](#section-halaman)
-- [Memulai](#memulai)
-- [Script](#script)
+- [Tech Stack](#tech-stack)
+- [Design System](#design-system)
+- [Project Structure](#project-structure)
+- [Page Sections](#page-sections)
+- [Getting Started](#getting-started)
+- [Available Scripts](#available-scripts)
 
 ---
 
-## Tumpukan Teknologi
+## Tech Stack
 
-| Layer        | Tools                          |
-| ------------ | ------------------------------ |
-| Framework    | Next.js 14 (App Router)        |
-| Bahasa       | TypeScript                     |
-| Styling      | Tailwind CSS + PostCSS         |
-| Animasi      | Framer Motion                  |
-| Font         | Inter (Google Fonts)           |
-| Utilitas     | `clsx`, `tailwind-merge`, CVA  |
+| Layer        | Tools                              |
+| ------------ | ---------------------------------- |
+| Framework    | Next.js 14 (App Router)            |
+| Language     | TypeScript                         |
+| Styling      | Tailwind CSS, PostCSS              |
+| Animation    | Framer Motion                      |
+| Font         | Inter (Google Fonts)               |
+| Utilities    | `clsx`, `tailwind-merge`, CVA      |
 
-## Sistem Desain
+## Design System
 
-- **Palet warna**: latar `#000`, teks putih, aksen kuning `#FFFF00`
-- **Tipografi**: keluarga font Inter (400 / 500 / 600 / 700)
-- **Komponen**: primitif UI reusable (`Button`, `Avatar`, `Tag`, `FeatureCard`) dengan variant pattern lewat `class-variance-authority`
-- **Animasi**: transisi masuk/keluar section via Framer Motion dengan `viewport` triggers
+- **Color palette**: background `#000`, foreground white, accent yellow `#FFFF00`
+- **Typography**: Inter font family (400 / 500 / 600 / 700)
+- **Components**: reusable UI primitives (`Button`, `Avatar`, `Tag`, `FeatureCard`) with variant patterns via `class-variance-authority`
+- **Motion**: enter/exit transitions on scroll using Framer Motion's `viewport` triggers
 
-## Struktur Proyek
+## Project Structure
 
 ```
 src/
@@ -70,52 +70,52 @@ src/
     └── TentangMarketplace.tsx
 ```
 
-## Section Halaman
+## Page Sections
 
 | Section                    | Highlight                                                                  |
 | -------------------------- | -------------------------------------------------------------------------- |
-| `Navbar`                   | Navigasi responsif dengan logo CreTechin                                   |
-| `Beranda`                  | Hero, value proposition, browser mockup, logo draggable                    |
-| `LogoTicker`               | Marquee logo platform sosial (FB, X, IG, TikTok, Threads, YouTube)         |
-| `TentangLearningCenter`    | Kursus video on-demand & bootcamp dengan mockup browser                    |
-| `TentangMarketplace`       | Marketplace aset digital + checklist benefits                              |
-| `Fitur`                    | 3 feature cards (Program Belajar, Marketplace, Manajemen Acara)            |
-| `Testimoni`                | Kutipan pengguna dengan avatar                                             |
-| `CallToAction`             | Teks berjalan horizontal dengan tagline "Mulai Sekarang"                   |
-| `Footer`                   | Tautan dan informasi kontributor                                           |
+| `Navbar`                   | Responsive navigation with the CreTechin logo                              |
+| `Beranda`                  | Hero, value proposition, browser mockup, draggable logo                    |
+| `LogoTicker`               | Marquee of social platform logos (FB, X, IG, TikTok, Threads, YouTube)     |
+| `TentangLearningCenter`    | On-demand video courses & bootcamps with browser mockup                    |
+| `TentangMarketplace`       | Digital asset marketplace with benefits checklist                         |
+| `Fitur`                    | Three feature cards (Program Belajar, Marketplace, Manajemen Acara)        |
+| `Testimoni`                | User testimonials with avatars                                            |
+| `CallToAction`             | Horizontally scrolling text with the tagline "Mulai Sekarang"              |
+| `Footer`                   | Links and contributor information                                         |
 
-## Memulai
+## Getting Started
 
-### Prasyarat
+### Prerequisites
 
-- Node.js ≥ 18
-- npm / yarn / pnpm / bun
+- Node.js 18+
+- npm, yarn, pnpm, or bun
 
-### Instalasi
+### Installation
 
 ```bash
-# 1. Clone
+# 1. Clone the repository
 git clone <repository-url>
 cd cretechin-landing-page
 
 # 2. Install dependencies
 npm install
 
-# 3. Jalankan dev server
+# 3. Start the development server
 npm run dev
 ```
 
-Buka <http://localhost:3000> di browser.
+Open <http://localhost:3000> in your browser.
 
-## Script
+## Available Scripts
 
-| Perintah         | Fungsi                          |
-| ---------------- | ------------------------------- |
-| `npm run dev`    | Menjalankan development server  |
-| `npm run build`  | Build production                |
-| `npm run start`  | Menjalankan production server   |
-| `npm run lint`   | Menjalankan ESLint              |
+| Command          | Purpose                          |
+| ---------------- | -------------------------------- |
+| `npm run dev`    | Start the development server     |
+| `npm run build`  | Build for production             |
+| `npm run start`  | Start the production server      |
+| `npm run lint`   | Run ESLint                       |
 
 ---
 
-© CreTechin. Front-end landing page, Next.js, TypeScript, Tailwind CSS, Framer Motion.
+© CreTechin. Frontend landing page built with Next.js, TypeScript, Tailwind CSS, and Framer Motion.
